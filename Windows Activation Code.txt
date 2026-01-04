@@ -1,0 +1,1 @@
+irm Https://get.activated.win | iex
